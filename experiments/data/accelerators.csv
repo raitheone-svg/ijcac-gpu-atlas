@@ -1,0 +1,7 @@
+accelerator,memory_gb,rel_throughput_bf16,rel_tput_source,inference_qps_resnet50,tdp_w,source
+H100-80GB,80,1.00,"mlperf_anchor: Training v4.1 BERT 8xH100 (NVIDIA/eos_ngc23.04_pytorch), reference",65000,700,"NVIDIA H100 datasheet"
+A100-80GB,80,0.33,"mlperf_anchor: BERT 64-GPU A100 vs H100 (v4.0 JuniperNetworks/a100_n8_ngc23.09 2.642 min vs v4.1 NVIDIA/eos_n8_ngc23.04 0.878 min)",30000,400,"NVIDIA A100 datasheet"
+A100-40GB,40,0.32,"mlperf_anchor: A100 SXM4 chip as 80GB (memory-reduced variant)",28000,400,"NVIDIA A100 datasheet"
+A10G,24,0.14,"modeled_estimate: not submitted to MLPerf Training; ratio from published inference specs",11000,150,"NVIDIA A10 datasheet"
+L4,24,0.11,"modeled_estimate: not submitted to MLPerf Training; ratio from published inference specs",9000,72,"NVIDIA L4 datasheet"
+T4,16,0.05,"modeled_estimate: not submitted to MLPerf Training; ratio from published inference specs",5000,70,"NVIDIA T4 datasheet"

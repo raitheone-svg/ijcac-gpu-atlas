@@ -1,0 +1,19 @@
+workload,workload_label,provider,instance_name,accelerator,count,agg_mem_gb,feasible,t_train_h,ondemand_usd_h,cost_per_run,ppd,spot_usd_h,cost_spot_closed,breakeven_spot_frac,ppd_norm
+resnet50_train,Image-classification training (ResNet-50),AWS,g4dn.xlarge,T4,1,16,True,288.0,0.526,151.488,0.095,0.197,61.032,0.93,0.683
+resnet50_train,Image-classification training (ResNet-50),AWS,g5.xlarge,A10G,1,24,True,102.857,1.006,103.474,0.139,0.402,44.479,0.93,1.0
+resnet50_train,Image-classification training (ResNet-50),AWS,p4d.24xlarge,A100-40GB,8,320,True,6.25,32.77,204.812,0.07,11.57,77.787,0.93,0.505
+resnet50_train,Image-classification training (ResNet-50),AWS,p5.48xlarge,H100-80GB,8,640,True,2.0,98.32,196.64,0.073,34.41,74.03,0.93,0.526
+resnet50_train,Image-classification training (ResNet-50),GCP,g2-standard-4,L4,1,24,True,130.909,0.85,111.273,0.129,0.298,41.964,0.93,0.93
+resnet50_train,Image-classification training (ResNet-50),GCP,a2-highgpu-8g,A100-40GB,8,320,True,6.25,29.39,183.687,0.078,8.82,59.299,0.93,0.563
+resnet50_train,Image-classification training (ResNet-50),GCP,a3-highgpu-8g,H100-80GB,8,640,True,2.0,88.49,176.98,0.081,30.97,66.63,0.93,0.585
+resnet50_train,Image-classification training (ResNet-50),Azure,NCasT4_v3,T4,1,16,True,288.0,0.53,152.64,0.094,0.17,52.667,0.93,0.678
+resnet50_train,Image-classification training (ResNet-50),Azure,ND_H100_v5,H100-80GB,8,640,True,2.0,98.32,196.64,0.073,37.56,80.807,0.93,0.526
+llm_pretrain,Large-language-model pre-training (reference),AWS,g4dn.xlarge,T4,1,16,False,,,,,,,,
+llm_pretrain,Large-language-model pre-training (reference),AWS,g5.xlarge,A10G,1,24,False,,,,,,,,
+llm_pretrain,Large-language-model pre-training (reference),AWS,p4d.24xlarge,A100-40GB,8,320,True,75.0,32.77,2457.75,0.07,11.57,933.448,0.93,0.864
+llm_pretrain,Large-language-model pre-training (reference),AWS,p5.48xlarge,H100-80GB,8,640,True,24.0,98.32,2359.68,0.073,34.41,888.365,0.93,0.9
+llm_pretrain,Large-language-model pre-training (reference),GCP,g2-standard-4,L4,1,24,False,,,,,,,,
+llm_pretrain,Large-language-model pre-training (reference),GCP,a2-highgpu-8g,A100-40GB,8,320,True,75.0,29.39,2204.25,0.078,8.82,711.583,0.93,0.963
+llm_pretrain,Large-language-model pre-training (reference),GCP,a3-highgpu-8g,H100-80GB,8,640,True,24.0,88.49,2123.76,0.081,30.97,799.554,0.93,1.0
+llm_pretrain,Large-language-model pre-training (reference),Azure,NCasT4_v3,T4,1,16,False,,,,,,,,
+llm_pretrain,Large-language-model pre-training (reference),Azure,ND_H100_v5,H100-80GB,8,640,True,24.0,98.32,2359.68,0.073,37.56,969.689,0.93,0.9

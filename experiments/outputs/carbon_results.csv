@@ -1,0 +1,10 @@
+provider,instance_name,accelerator,count,t_h,kg_central,kg_lo,kg_hi,kg_lowcarbon
+AWS,g4dn.xlarge,T4,1,288.0,21.626,19.469,24.935,3.507
+AWS,g5.xlarge,A10G,1,102.857,10.57,9.191,12.559,1.714
+AWS,p4d.24xlarge,A100-40GB,8,6.25,7.682,6.167,9.712,1.246
+AWS,p5.48xlarge,H100-80GB,8,2.0,4.119,3.279,5.239,0.668
+GCP,g2-standard-4,L4,1,130.909,11.53,10.367,13.307,1.609
+GCP,a2-highgpu-8g,A100-40GB,8,6.25,8.928,7.168,11.287,1.246
+GCP,a3-highgpu-8g,H100-80GB,8,2.0,4.787,3.811,6.089,0.668
+Azure,NCasT4_v3,T4,1,288.0,21.626,19.469,24.935,3.507
+Azure,ND_H100_v5,H100-80GB,8,2.0,4.119,3.279,5.239,0.668

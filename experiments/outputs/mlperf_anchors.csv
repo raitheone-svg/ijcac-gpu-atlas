@@ -1,0 +1,6 @@
+repo,submitter,system,benchmark,gpu_model,gpus,n_runs,median_ttt_min,per_gpu_rate
+training_results_v4.1,NVIDIA,eos_ngc23.04_pytorch,bert,NVIDIA H100-SXM5-80GB,8,10,5.476,0.022826
+training_results_v4.1,NVIDIA,h200_ngc23.09_pytorch,bert,NVIDIA H200-SXM5-141GB,8,10,5.326,0.02347
+training_results_v4.1,NVIDIA,b200_preview_pytorch,bert,NVIDIA Blackwell GPU (B200-SXM-180GB),8,10,3.711,0.033686
+training_results_v4.1,NVIDIA,eos_n8_ngc23.04_pytorch,bert,NVIDIA H100-SXM5-80GB,64,9,0.878,0.017795
+training_results_v4.0,JuniperNetworks,a100_n8_ngc23.09_pytorch,bert,NVIDIA A100-SXM4-80GB,64,10,2.642,0.005915

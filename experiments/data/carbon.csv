@@ -1,0 +1,5 @@
+region,gco2_per_kwh,source
+us-east-1,370,"Representative public grid carbon intensity (methodology after Dodge et al., 2022)"
+eastus,370,"Representative public grid carbon intensity (methodology after Dodge et al., 2022)"
+us-central1,430,"Representative public grid carbon intensity (methodology after Dodge et al., 2022)"
+europe-north1,60,"Representative low-carbon region (methodology after Dodge et al., 2022)"

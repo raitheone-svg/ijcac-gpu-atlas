@@ -1,0 +1,10 @@
+provider,instance_name,accelerator,count,interconnect,scaling_efficiency
+AWS,g4dn.xlarge,T4,1,PCIe,1.00
+AWS,g5.xlarge,A10G,1,PCIe,1.00
+AWS,p4d.24xlarge,A100-40GB,8,NVSwitch,0.90
+AWS,p5.48xlarge,H100-80GB,8,NVSwitch,0.90
+GCP,g2-standard-4,L4,1,PCIe,1.00
+GCP,a2-highgpu-8g,A100-40GB,8,NVSwitch,0.90
+GCP,a3-highgpu-8g,H100-80GB,8,NVSwitch,0.90
+Azure,NCasT4_v3,T4,1,PCIe,1.00
+Azure,ND_H100_v5,H100-80GB,8,NVSwitch,0.90
