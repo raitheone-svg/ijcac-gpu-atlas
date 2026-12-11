@@ -58,3 +58,10 @@ python3 build_manuscript.py
 ## Git
 
 This is a plain folder. To make it a git repo: `git init && git add -A && git commit -m "initial"`.
+
+## License
+
+Code is released under the MIT License (see `LICENSE`). The input data are
+public, non-licensed values compiled from the sources cited in each data file;
+the MLPerf performance anchors are derived from the public MLCommons result
+repositories.

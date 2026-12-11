@@ -1053,11 +1053,12 @@ P("The complete pipeline that produces every table and figure in this paper, "
   "together with the public input files, the accelerator normalization mapping, "
   "and the dated price snapshot, is released as an open artifact so that the "
   "atlas can be independently re-executed and refreshed. The repository contains "
-  "the data files, the computation implementing Equations 1 through 5, and the "
-  "figure-generation scripts, with a description of the exact public pricing "
-  "endpoints used for each provider. [Repository link to be inserted on "
-  "acceptance; for double-blind review the artifact is provided as anonymized "
-  "supplementary material.]", BODY0)
+  "the data files, the computation implementing Equations 1 through 5, the "
+  "figure-generation scripts, and the MLPerf extraction script that reproduces "
+  "the measured performance anchors from the public result logs, with a "
+  "description of the exact public pricing endpoints used for each provider. The "
+  "repository is publicly available at "
+  "https://github.com/raitheone-svg/ijcac-gpu-atlas", BODY0)
 
 P("COMPETING INTERESTS", H1)
 P("The authors declare that there are no competing interests associated with "
